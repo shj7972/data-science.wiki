@@ -11,7 +11,7 @@ Test Page Content
 ```
 public class HelloWorld{
        public static void main(String[] args){
-              Systemj.out.println("Hello World");
+              System.out.println("Hello World");
        }
 }
 ```
